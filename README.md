@@ -19,6 +19,7 @@ Last update: 2026-12-01
 
 | 日期 | 分析篇数 | 链接 |
 | --- | --- | --- |
+| 2026-12-02 | 8 篇 | [summaries/2026-12-02.md](summaries/2026-12-02.md) |
 | 2026-12-01 | 8 篇 | [summaries/2026-12-01.md](summaries/2026-12-01.md) |
 | 2026-11-30 | 7 篇 | [summaries/2026-11-30.md](summaries/2026-11-30.md) |
 | 2026-11-29 | 8 篇 | [summaries/2026-11-29.md](summaries/2026-11-29.md) |
